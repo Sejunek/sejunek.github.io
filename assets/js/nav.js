@@ -75,7 +75,7 @@
           '<p class="t-mono muted">' +
             '<a href="#" target="_blank" rel="noopener">BEHANCE</a> · ' +
             '<a href="#" target="_blank" rel="noopener">NOTION</a> · ' +
-            '<a href="#" target="_blank" rel="noopener">LINKEDIN</a>' +
+            '<a href="https://www.linkedin.com/in/sejune-kwon-6a35a7355/" target="_blank" rel="noopener">LINKEDIN</a>' +
           '</p></div>';
   panel.innerHTML = html;
 
